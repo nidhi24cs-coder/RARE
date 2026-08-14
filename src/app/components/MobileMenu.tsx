@@ -143,6 +143,20 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               <ul className="space-y-1">
                 <li>
                   <Link
+                    to="/sell"
+                    onClick={handleLinkClick}
+                    className={`block px-4 py-4 text-sm uppercase tracking-[3px] font-normal transition-colors duration-300 rounded-sm ${
+                      isActive("/sell")
+                        ? "text-rose bg-rose/5"
+                        : "text-dark hover:text-rose hover:bg-rose/5"
+                    }`}
+                    style={{ fontFamily: "Jost, sans-serif" }}
+                  >
+                    Sell on RARE
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     to="/team"
                     onClick={handleLinkClick}
                     className={`block px-4 py-4 text-sm uppercase tracking-[3px] font-normal transition-colors duration-300 rounded-sm ${

@@ -19,6 +19,7 @@ import { DestinationPortal } from "./pages/DestinationPortal";
 import { BookingReview } from "./pages/BookingReview";
 import { BookingConfirmation } from "./pages/BookingConfirmation";
 import { Partner } from "./pages/Partner";
+import { Seller } from "./pages/Seller";
 
 // 2. The New Pages we built today (Using ../pages/)
 import { Mirror } from "../pages/Mirror";
@@ -51,7 +52,8 @@ export const router = createBrowserRouter([
       { path: "booking-review", Component: BookingReview },
       { path: "booking-confirmation", Component: BookingConfirmation },
       { path: "partner", Component: Partner },
-      
+      { path: "sell", Component: Seller },
+
       // New Routes
       { path: "the-mirror", Component: Mirror },
       { path: "about", Component: About },

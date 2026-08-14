@@ -90,6 +90,14 @@ export function Navbar() {
             >
               Partner
             </Link>
+            <Link
+              to="/sell"
+              className={`text-[10px] uppercase tracking-[3px] font-normal transition-colors duration-300 ${
+                isActive("/sell") ? "text-rose" : "text-dark hover:text-rose"
+              }`}
+            >
+              Sell
+            </Link>
           </div>
 
           {/* Right Icons - Inline size: 16px, stroke weight 1.3px, primary color Rose */}

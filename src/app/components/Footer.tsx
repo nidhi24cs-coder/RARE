@@ -109,6 +109,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/sell" className="text-[11px] text-cream/70 hover:text-rose transition-colors duration-300 font-light">
+                  Sell on RARE
+                </Link>
+              </li>
+              <li>
                 <Link to="/careers" className="text-[11px] text-cream/70 hover:text-rose transition-colors duration-300 font-light">
                   Careers
                 </Link>
